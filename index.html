@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CM 206 Memory Room</title>
+
+  <!-- 🎨 CSS WAJIB DI SINI -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- 🌙 INTRO -->
+<div id="intro">
+  <h1 class="typing"></h1>
+  <button onclick="enterRoom()">Enter Room</button>
+</div>
+
+<!-- 🏠 MAIN APP -->
+<div id="app" class="hidden">
+
+  <header>
+    <h2>CM 206 Memory Room</h2>
+    <button onclick="toggleEdit()">Edit CM 206</button>
+  </header>
+
+  <!-- 👥 MEMBERS -->
+  <section id="members"></section>
+
+  <!-- 🖼 MEMORY -->
+  <section id="memoryWall">
+    <h3>Memory Wall</h3>
+
+    <input type="file" id="uploadMemory">
+    <input type="text" id="memoryText" placeholder="caption...">
+    <button onclick="addMemory()">Add Memory</button>
+
+    <div id="memories"></div>
+  </section>
+
+  <!-- 📌 NOTES -->
+  <section id="notes">
+    <h3>Guest Notes</h3>
+
+    <textarea id="noteText" placeholder="write note..."></textarea>
+    <button onclick="addNote()">Add Note</button>
+
+    <div id="noteList"></div>
+  </section>
+
+  <!-- 💌 THANK YOU -->
+  <section id="thankyou">
+    <h2 id="thankText"></h2>
+    <p id="endingText"></p>
+  </section>
+
+</div>
+
+<!-- ⚙️ JS WAJIB PALING BAWAH -->
+<script src="script.js"></script>
+
+</body>
+</html>
